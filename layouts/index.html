@@ -2,46 +2,24 @@
 <div class="main column">
     <div class="container">
         <div class="content">
-            {{ range where .Data.Pages "Title" "Home" }}
-                <div class="markdown">
-                {{ .Content }}
-                </div>
+            {{ with .Site.Params.forsida_texti }}
+            <div class="markdown"><p>{{ . }}</p></div>
             {{ end }}
 
-            {{ if isset .Site.Params "latestpostcount" }}
-                <div class="posts">
-                {{ $nbPosts := len (where .Data.Pages "Section" "blog") }}
-                {{ if gt $nbPosts 0 }}
-                    <div class="page-heading">Latest posts</div>
-                    <ul>
-                    {{ range (first .Site.Params.latestpostcount (where .Pages "Section" "blog")).GroupByDate "Jan, 2006" "desc" }}
-                        <li class="groupby">{{ .Key }}</li>
-                        {{ range sort .Pages "Date" "desc" }}
-                            {{ partial "li.html" . }}
-                        {{ end }}
-                    {{ end }}
-                    </ul>
-
-                    {{ if gt $nbPosts .Site.Params.latestpostcount }}
-                        <a href="./blog/" class="see-more">See more ...</a>
-                    {{ end }}
-                {{ end }}
-                </div>
-            {{ end }}
-
-            <div class="best-posts">
-            {{ $nbPosts := len (where .Data.Pages "Params.best" true) }}
-            {{ if gt $nbPosts 0 }}
-                <div class="page-heading">Best posts</div>
+            {{ $posts := where (where .Site.RegularPages "Section" "blogg") "Title" "!=" "" }}
+            {{ with $posts }}
+            <div class="posts">
+                <div class="page-heading">Nýjustu færslur</div>
                 <ul>
-                {{ range sort .Data.Pages "Date" "desc" }}
-                    {{ if eq .Params.best true }}
-                        {{ partial "li.html" . }}
-                    {{ end }}
+                {{ range first site.Params.latestpostcount .ByDate.Reverse }}
+                    {{ partial "li.html" . }}
                 {{ end }}
                 </ul>
-            {{ end }}
+                {{ if gt (len .) site.Params.latestpostcount }}
+                <p><a href="{{ "blogg/" | relURL }}" class="see-more">Allar færslur</a></p>
+                {{ end }}
             </div>
+            {{ end }}
         </div>
     </div>
 </div>

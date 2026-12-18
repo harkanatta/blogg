@@ -14,8 +14,14 @@ disableKinds = ["taxonomy", "term"]
 enableEmoji = true
 enableRobotsTXT = true
 
-[permalinks]
-  blog = "blog/:slug/"
+# Old posts and embedded widgets with no front matter; they showed up as
+# untitled pages in the sitemap. Files are kept, just not published.
+ignoreFiles = [
+  'content/blogg/2020-01-23-experiment-with-d3-and-r-markdown\.html$',
+  'content/blogg/2021-04-24-the-weather\.html$',
+  'content/blogg/2021-04-24-the-weather/',
+  'content/blogg/skjol/(globed3|SankeySources)\.html$',
+]
 
 [params]
   dateform = "Jan 2, 2006"
@@ -28,6 +34,8 @@ enableRobotsTXT = true
   progressively = false
   share = true
   latestpostcount = 5
+  # Homepage intro text
+  forsida_texti = "Ég er sjávarlíffræðingur á Skagaströnd. Hér eru ljósmyndir af botndýrum, skýrslur, erindi og stöku bloggfærsla."
   github = "harkanatta"
   email = "valtyrgullhjarta@gmail.com"
   social_banner = "img/banner.png"

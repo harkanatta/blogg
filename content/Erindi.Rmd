@@ -31,7 +31,7 @@ Below is the [talk](https://harkanatta.github.io/embs23/#/title-slide)
 
 ## - Sources and Pathways of Microplastics to Icelandic Seas
 [International Symposium on Plastics in the Arctic](https://www.arcticplastics2020.is/index.php/en/) March 2020.
-This is a talk from a report made for the **Environmental Ministry of Iceland**. Below is the [talk :man_teacher:](https://harkanatta.github.io/mp-mirror) and [here is the report 📔](https://harkanatta.github.io/orplastskyrslaUAR/) *in Icelandic* 
+This is a talk from a report made for the **Environmental Ministry of Iceland**. Below is the [talk 👨‍🏫](https://harkanatta.github.io/mp-mirror) and [here is the report 📔](https://harkanatta.github.io/orplastskyrslaUAR/) *in Icelandic* 
 
 <iframe src="https://harkanatta.github.io/mp-mirror" width="100%" height="400" allowfullscreen
         style="border:0" loading="lazy"></iframe>
