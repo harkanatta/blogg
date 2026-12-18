@@ -3,7 +3,7 @@ title: "Pectinaria granulata"
 date: 2026-09-21
 draft: false
 hopur: "Pectinariidae"
-myndafjoldi: 3
+myndafjoldi: 15
 ---
 
 {{< load-photoswipe >}}

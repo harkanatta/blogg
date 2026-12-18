@@ -3,7 +3,7 @@ title: "Praxillella praetermissa"
 date: 2026-09-21
 draft: false
 hopur: "Maldanidae"
-myndafjoldi: 12
+myndafjoldi: 19
 ---
 
 {{< load-photoswipe >}}

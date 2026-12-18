@@ -2,7 +2,7 @@
 title: "Microphthalmus aberrans"
 date: 2026-09-21
 draft: false
-myndafjoldi: 9
+myndafjoldi: 12
 ---
 
 {{< load-photoswipe >}}

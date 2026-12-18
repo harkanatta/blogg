@@ -1,10 +1,11 @@
 ---
-title: "Etone longa"
+title: "Eteone longa"
 date: 2026-09-21
 draft: false
-myndafjoldi: 4
+aliases: ["/myndasafn/etone-longa/"]
+myndafjoldi: 17
 ---
 
 {{< load-photoswipe >}}
 
-{{< gallery dir="myndir/etone-longa" caption-text="Etone longa" >}}{{< /gallery >}}
+{{< gallery dir="myndir/eteone-longa" caption-text="Eteone longa" >}}{{< /gallery >}}

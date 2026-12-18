@@ -2,7 +2,7 @@
 title: "Phyllodoce maculata"
 date: 2026-09-21
 draft: false
-myndafjoldi: 3
+myndafjoldi: 19
 ---
 
 {{< load-photoswipe >}}

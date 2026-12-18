@@ -2,7 +2,7 @@
 title: "Scoloplos armiger"
 date: 2026-09-21
 draft: false
-myndafjoldi: 5
+myndafjoldi: 17
 ---
 
 {{< load-photoswipe >}}

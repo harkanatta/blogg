@@ -2,7 +2,7 @@
 title: "Óþekkt"
 date: 2026-09-21
 draft: false
-myndafjoldi: 6
+myndafjoldi: 12
 ---
 
 {{< load-photoswipe >}}

@@ -3,7 +3,7 @@ title: "Cossura longocirrata"
 date: 2026-09-21
 draft: false
 hopur: "Cossuridae"
-myndafjoldi: 3
+myndafjoldi: 5
 ---
 
 {{< load-photoswipe >}}

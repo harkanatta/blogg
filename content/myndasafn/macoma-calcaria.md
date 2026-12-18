@@ -3,7 +3,7 @@ title: "Macoma calcaria"
 date: 2026-09-21
 draft: false
 hopur: "bivalvia"
-myndafjoldi: 5
+myndafjoldi: 9
 ---
 
 {{< load-photoswipe >}}
